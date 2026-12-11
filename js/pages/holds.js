@@ -3,7 +3,7 @@ import { db, toast, esc, today, showName } from '../app.js';
 // 比對單號用：只留英文和數字（有沒有「-」都算同一張）
 const keyOf = c => String(c ?? '').toUpperCase().replace(/[^A-Z0-9]/g, '');
 
-const LOOKBACK_DAYS = 14;
+const LOOKBACK_DAYS = 90;   // 往回找幾天內的版單（逾期很久的單也要刷得到）
 const LS_DRAFT = 'dianhuo.holds.draft';
 const LS_WHO   = 'dianhuo.holds.who';
 const REASONS = ['貨件未齊', '不在配送範圍內', '已與客戶聯繫另約時間', '待客人自取', '改走同業，不會到貨', '其他'];

@@ -11,7 +11,7 @@ const keyOf = c => String(c ?? '').toUpperCase().replace(/[^A-Z0-9]/g, '');
 // 照片會壓縮，並蓋上日期時間與單號浮水印
 // =====================================================
 
-const LOOKBACK_DAYS = 30;
+const LOOKBACK_DAYS = 90;   // 往回找幾天內的版單
 const NOTES = ['本人簽收', '家人／同事代收', '管理室／警衛代收', '放置指定位置', '其他'];
 
 let current = null;     // 目前這張單

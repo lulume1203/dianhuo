@@ -4,7 +4,7 @@ import { db, toast, esc, today, showName, can } from '../app.js';
 const keyOf = c => String(c ?? '').toUpperCase().replace(/[^A-Z0-9]/g, '');
 
 // 往回找幾天內的版單（分批到貨、留倉後才出車的單）
-const LOOKBACK_DAYS = 14;
+const LOOKBACK_DAYS = 90;   // 往回找幾天內的版單（逾期很久的單也要刷得到）
 const LS_DRAFT   = 'dianhuo.dispatch.draft';
 const LS_SCANNER = 'dianhuo.dispatch.scanner';
 
